@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+void welcome() {
+    printf("Welcome to RAW Recruitment Task!\n");
+}
+
+int main() {
+    printf("Hello World!\n");
+    welcome();
+    return 0;
+}
